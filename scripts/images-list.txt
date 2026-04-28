@@ -1,0 +1,7 @@
+rancher/klipper-helm:v0.9.14-build20260309
+rancher/mirrored-pause:3.6
+rancher/mirrored-coredns-coredns:1.14.2
+rancher/local-path-provisioner:v0.0.35
+myapp-flask:latest
+mysql:8.0
+redis:alpine
